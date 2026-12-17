@@ -18,7 +18,7 @@ export function navItems(lang: Locale, t: Dictionary["nav"]) {
 export function Header({ lang, t }: { lang: Locale; t: Dictionary["nav"] }) {
   const items = navItems(lang, t);
   return (
-    <header className="sticky top-0 z-40 border-b border-line/70 bg-cream/90 backdrop-blur supports-[backdrop-filter]:bg-cream/80">
+    <header className="sticky top-0 z-40 border-b border-line/70 bg-cream/[0.97]">
       <div className="container-site flex h-16 items-center justify-between gap-4">
         <BrandWordmark href={href(lang, "home")} />
         <nav aria-label={t.mainNav} className="hidden lg:block">
