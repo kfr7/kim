@@ -30,10 +30,10 @@ export const site = {
   /** Show the personal transformation section. */
   showTransformation: true,
   photos: {
-    hero: { src: "/images/hero-kimi.jpg", width: 1086, height: 1448 },
+    hero: { src: "/images/hero-kimi.jpg", width: 1086, height: 1258 },
     about: { src: "/images/about-kimi.jpg", width: 720, height: 1024 },
     progressThen: { src: "/images/progress-2018.jpg", width: 800, height: 800 },
-    progressNow: { src: "/images/progress-now.jpg", width: 1320, height: 2052 },
+    progressNow: { src: "/images/progress-now.jpg", width: 1200, height: 1600 },
     community: [
       { src: "/images/community-1.jpg", width: 1320, height: 1996 },
       { src: "/images/community-2.jpg", width: 1320, height: 1914 },

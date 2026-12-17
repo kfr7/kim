@@ -120,7 +120,7 @@ const en = {
     thenLabel: "2018",
     nowLabel: "Today",
     thenAlt: "Kimi in 2018, at the beginning of her fitness journey",
-    nowAlt: "Kimi today, in the gym mirror",
+    nowAlt: "Kimi today, mirror photo in the gym locker room",
   },
   community: {
     label: "CONNECT",

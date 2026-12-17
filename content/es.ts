@@ -118,7 +118,7 @@ const es: Dictionary = {
     thenLabel: "2018",
     nowLabel: "Hoy",
     thenAlt: "Kimi en 2018, al comienzo de su camino fitness",
-    nowAlt: "Kimi hoy, frente al espejo del gimnasio",
+    nowAlt: "Kimi hoy, foto en el espejo del vestidor del gimnasio",
   },
   community: {
     label: "CONTACTO",

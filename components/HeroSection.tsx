@@ -36,7 +36,7 @@ export function HeroSection({ lang, t }: { lang: Locale; t: Dictionary["hero"] }
               priority
               fetchPriority="high"
               sizes="(min-width: 1024px) 464px, (min-width: 768px) 432px, 90vw"
-              className="object-cover object-[50%_40%]"
+              className="object-cover object-[50%_30%]"
             />
           </div>
         </div>
