@@ -213,7 +213,9 @@ export async function sendConfirmation(lead: Lead) {
 }
 
 export async function notifyKimi(lead: Lead) {
-  const to = process.env.LEAD_NOTIFY_EMAIL ?? process.env.RESEND_REPLY_TO ?? site.email;
+  // Test submissions (Resend's test inbox domain) never reach Kimi.
+  const isTest = lead.email.endsWith("@resend.dev");
+  const to = isTest ? "delivered@resend.dev" : (process.env.LEAD_NOTIFY_EMAIL ?? process.env.RESEND_REPLY_TO ?? site.email);
   const { subject, html, text } = notificationEmail(lead);
   await sendEmail({ from: from(), to, reply_to: lead.email, subject, html, text });
 }

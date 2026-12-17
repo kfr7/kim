@@ -32,6 +32,8 @@ Both forms post to `app/api/leads/route.ts`, which validates on the server, bloc
 2. Adds the contact to the **Free guide** or **Coaching waitlist** segment.
 3. Emails the visitor (guide link or waitlist confirmation, in their language) and sends Kimi a notification.
 
+To test the forms on production, use an address like `delivered+test@resend.dev`: the notification goes to Resend's test inbox instead of Kimi. Delete the test contact in Resend afterwards.
+
 People who don't tick the marketing box are stored as `unsubscribed` so broadcasts skip them; an existing opt-in is never removed by a later form. To see or export leads: Resend dashboard → Audience → Contacts (filter by segment, export CSV).
 
 ManyChat / Instagram: link to `https://kimberlyvanessa.com/es/guia-gratis?utm_source=manychat&utm_medium=dm&utm_campaign=regalo` so DM leads land in the same list. The Instagram bio link should be `https://kimberlyvanessa.com/?utm_source=instagram&utm_medium=social&utm_campaign=bio` (the root redirects by browser language and keeps the UTM tags).
