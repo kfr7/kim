@@ -1,65 +1,60 @@
-import Link from 'next/link';
-import Image from 'next/image';
-import { getTranslations } from 'next-intl/server';
+import Link from "next/link";
+import { href, type Locale } from "@/lib/i18n";
+import type { Dictionary } from "@/content/en";
+import { SocialLinks } from "./SocialLinks";
+import { CurrentYear } from "./CurrentYear";
 
-export async function Footer() {
-  const t = await getTranslations('footer');
-
+export function Footer({ lang, t, social }: { lang: Locale; t: Dictionary["footer"]; social: Dictionary["community"] }) {
+  const explore = [
+    { label: t.about, href: href(lang, "home", "about") },
+    { label: t.guide, href: href(lang, "guide") },
+    { label: t.coaching, href: href(lang, "coaching") },
+    { label: t.contact, href: href(lang, "home", "connect") },
+  ];
   return (
-    <footer className="border-t border-zinc-800/50 bg-surface mt-24">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="flex flex-col items-center gap-6">
-          {/* Logo */}
-          <Image
-            src="/logos/KV-Logo-transparent-white.png"
-            alt="KV Logo"
-            width={48}
-            height={48}
-            className="object-contain opacity-80"
-          />
-
-
-          {/* Social + contact */}
-          <div className="flex items-center gap-6 text-sm text-text-secondary">
-            <a
-              href="https://www.instagram.com/kim.montepeque/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors"
-              aria-label="Instagram"
-            >
-              Instagram
-            </a>
-            <a
-              href="https://www.tiktok.com/@kim.montepeque"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-accent transition-colors"
-              aria-label="TikTok"
-            >
-              TikTok
-            </a>
-            <a
-              href="mailto:kimberlyvanessagym@gmail.com"
-              className="hover:text-accent transition-colors"
-            >
-              {t('contact')}
-            </a>
-          </div>
-
-          {/* Legal links */}
-          <div className="flex items-center gap-4 text-xs text-text-muted">
-            <Link href="/privacy" className="hover:text-text-secondary transition-colors">
-              {t('privacy')}
-            </Link>
-            <span>·</span>
-            <Link href="/terms" className="hover:text-text-secondary transition-colors">
-              {t('terms')}
-            </Link>
-          </div>
-
-          <p className="text-xs text-text-muted">{t('rights')}</p>
+    <footer className="bg-espresso text-cream/85">
+      <div className="container-site grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr_1fr] md:py-16">
+        <div>
+          <p className="font-serif text-lg font-semibold tracking-[0.22em] text-cream">SOY KIMI FIT</p>
+          <p className="mt-3 font-serif text-xl italic text-cream">Strong Body, Soft Energy.</p>
+          <p className="mt-2 text-sm">{t.categories}</p>
         </div>
+        <nav aria-label={t.explore}>
+          <h2 className="mb-4 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-pink">{t.explore}</h2>
+          <ul className="space-y-2.5">
+            {explore.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="inline-block py-1 hover:text-white transition-colors">
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <div>
+          <h2 className="mb-4 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-pink">{t.follow}</h2>
+          <SocialLinks labels={social} variant="plain" location="footer" />
+        </div>
+        <nav aria-label={t.legal}>
+          <h2 className="mb-4 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-pink">{t.legal}</h2>
+          <ul className="space-y-2.5">
+            <li>
+              <Link href={href(lang, "privacy")} className="inline-block py-1 hover:text-white transition-colors">
+                {t.privacy}
+              </Link>
+            </li>
+            <li>
+              <Link href={href(lang, "terms")} className="inline-block py-1 hover:text-white transition-colors">
+                {t.terms}
+              </Link>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div className="border-t border-cream/15">
+        <p className="container-site py-6 text-sm text-cream/70">
+          © <CurrentYear initial={new Date().getFullYear()} /> {t.rights}
+        </p>
       </div>
     </footer>
   );
