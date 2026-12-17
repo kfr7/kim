@@ -7,7 +7,7 @@ export function TransformationSection({ t }: { t: Dictionary["transformation"] }
   if (!site.showTransformation) return null;
   const photos = [
     { ...site.photos.progressThen, label: t.thenLabel, alt: t.thenAlt, position: "object-[50%_35%]" },
-    { ...site.photos.progressNow, label: t.nowLabel, alt: t.nowAlt, position: "object-[40%_60%]" },
+    { ...site.photos.progressNow, label: t.nowLabel, alt: t.nowAlt, position: "object-center" },
   ];
   return (
     <section aria-labelledby="transformation-title" className="section bg-blush">
