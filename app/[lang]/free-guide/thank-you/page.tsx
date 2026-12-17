@@ -60,7 +60,7 @@ export default async function GuideThanksPage({ params }: PageProps<"/[lang]/fre
             </div>
           </div>
         </div>
-        <div className="max-w-[24rem] justify-self-center">
+        <div className="w-full max-w-[24rem] justify-self-center">
           <GuideCover alt={t.guide.coverAlt} sizes="(min-width: 768px) 384px, 80vw" />
         </div>
       </div>
