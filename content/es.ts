@@ -42,7 +42,7 @@ const es: Dictionary = {
     text: "Construye un cuerpo fuerte y una mente disciplinada, mientras disfrutas el proceso de convertirte en tu mejor versión.",
     primary: "Obtén mi guía gratuita",
     secondary: "Comienza tu transformación",
-    imageAlt: "Kimi sonriendo en el gimnasio, con una chaqueta clara y leggings rosados",
+    imageAlt: "Kimi tomándose una selfie en el espejo del gimnasio con un conjunto lila y audífonos",
   },
   about: {
     label: "CONOCE A KIMI",
@@ -132,7 +132,7 @@ const es: Dictionary = {
     photoAlts: [
       "Kimi en el gimnasio con leggings claros",
       "Kimi con leggings rosados, foto en el espejo",
-      "Kimi con un conjunto negro en el gimnasio",
+      "Kimi con leggings azules y audífonos, foto en el espejo del gimnasio",
     ],
   },
   footer: {

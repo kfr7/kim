@@ -45,7 +45,7 @@ export default async function OgImage({ params }: { params: Promise<{ lang: stri
         </div>
         <div style={{ display: "flex", width: 480, height: 630, background: "#F1E4E1", alignItems: "flex-end", justifyContent: "center" }}>
           {/* eslint-disable-next-line jsx-a11y/alt-text */}
-          <img src={src} width={400} height={560} style={{ objectFit: "cover", objectPosition: "50% 15%", borderTopLeftRadius: 200, borderTopRightRadius: 200 }} />
+          <img src={src} width={400} height={560} style={{ objectFit: "cover", objectPosition: "50% 40%", borderTopLeftRadius: 200, borderTopRightRadius: 200 }} />
         </div>
       </div>
     ),

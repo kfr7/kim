@@ -43,7 +43,7 @@ const en = {
     text: "Build a strong body and a disciplined mind while enjoying the journey of becoming your best self.",
     primary: "Get My Free Workout Guide",
     secondary: "Start Your Transformation",
-    imageAlt: "Kimi smiling in the gym, wearing a light jacket and pink leggings",
+    imageAlt: "Kimi taking a mirror selfie at the gym in a lavender set and headphones",
   },
   about: {
     label: "MEET KIMI",
@@ -134,7 +134,7 @@ const en = {
     photoAlts: [
       "Kimi in the gym in light leggings",
       "Kimi in pink leggings, mirror photo",
-      "Kimi in a black set at the gym",
+      "Kimi in blue leggings and headphones, mirror photo at the gym",
     ],
   },
   footer: {
